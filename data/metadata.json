@@ -1,0 +1,37 @@
+{
+  "folders": {
+    "data": "Student input dataset (localities, UATs, adjacency graph, demographics, terrain, transport, public services, economy)",
+    "maps": "County definitions as {county_name: [locality_siruta, ...]}",
+    "assets": "Internal rendering geometry used by display_map.py (UAT polygons, sub-UAT locality Voronoi cells, national border)"
+  },
+  "coordinate_system": {
+    "base_crs": "EPSG:3844 (Dealul Piscului 1970 / Stereo 70)",
+    "units": "kilometers",
+    "origin_easting_m": 134000.0,
+    "origin_northing_m": 235000.0,
+    "formula": "x_km = (stereo70_easting_m - origin_easting_m) / 1000, y_km = (stereo70_northing_m - origin_northing_m) / 1000",
+    "bbox_km": {
+      "min_x_km": 0.0,
+      "min_y_km": 0.0,
+      "max_x_km": 736.65,
+      "max_y_km": 518.22
+    }
+  },
+  "counts": {
+    "localities": 13750,
+    "uats": 3181,
+    "counties_current": 42,
+    "counties_proposed_ccir": 15,
+    "uat_adjacency_edges": 9277,
+    "romania_pop_2021": 19053815,
+    "romania_area_km2": 238396.58
+  },
+  "sources": [
+    "ANCPI / geo-spatial.org administrative boundaries (2021-12-23) & localities (2020-12-31)",
+    "INSSE Recensământul Populației și Locuințelor 2021 (Tabel 1.22, 5.29, 5.30, 7.12)",
+    "EU-DEM 25m elevation via OpenTopoData",
+    "geo-spatial.org Romanian Relief Units (Candrea et al.)",
+    "OpenStreetMap Romania extract (roads, rivers, rail stations, hospitals, IATA airports)",
+    "data.gov.ro Ministry of Education SIIIR Schools GPS & RMU Universities 2020"
+  ]
+}
